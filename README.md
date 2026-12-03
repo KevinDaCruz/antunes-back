@@ -27,7 +27,7 @@ API REST d'Antunes, marketplace d'électronique d'occasion et reconditionnée, d
 npm install
 cp .env.example .env   # puis renseigne les valeurs
 docker compose up -d   # MongoDB sur localhost:27018
-npm run seed           # vendeur de démo + 4 annonces
+npm run seed           # 10 vendeurs de démo + 100 annonces avec photos
 npm run dev            # API sur http://localhost:4000
 ```
 
@@ -49,7 +49,7 @@ stripe listen --forward-to localhost:4000/api/payments/webhook
 | `npm test`              | Tests (MongoDB en mémoire, isolé)              |
 | `npm run test:watch`    | Tests en mode interactif                       |
 | `npm run test:coverage` | Tests + rapport de couverture                  |
-| `npm run seed`          | Réinitialise les annonces avec des données de démo |
+| `npm run seed`          | Réinitialise les annonces, commandes et conversations avec le catalogue de démo (100 annonces) |
 
 ## Structure du projet
 
